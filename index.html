@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+
+🌡️ AetherScale | Nebula Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1 id="main-title"> 
+
+🌡️AetherScale</h1>
+
+    <input type="number" id="temperature" placeholder="0.00" step="any">
+
+    <div class="units">
+        <select id="fromUnit">
+            <option value="C">Celsius</option>
+            <option value="F">Fahrenheit</option>
+            <option value="K">Kelvin</option>
+        </select>
+
+        <button onclick="swapUnits()" class="swap" title="Swap Units">↔</button>
+
+        <select id="toUnit">
+            <option value="F" selected>Fahrenheit</option>
+            <option value="C">Celsius</option>
+            <option value="K">Kelvin</option>
+        </select>
+    </div>
+
+    <button onclick="convertTemperature()" class="convert-btn">Convert Now</button>
+
+    <div class="result-container">
+        <div class="result" id="result">Awaiting Input...</div>
+    </div>
+
+    <div class="history-section" id="historySection" style="display: none;">
+        <hr>
+        <h3>Recent History</h3>
+        <ul id="historyList"></ul>
+        <button onclick="clearHistory()" class="clear-btn">Clear History</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
